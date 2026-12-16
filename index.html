@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>牧场物语 · 四季</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<div id="loading">
+  <div class="lg-title">牧场物语 · 四季</div>
+  <div class="lg-bar"><i></i></div>
+  <div class="lg-msg">正在加载牧场…</div>
+  <div class="lg-err"></div>
+</div>
+
+<div id="app"></div>
+
+<!-- 顶部时间条 -->
+<div id="topbar" class="panel">
+  <div class="season" id="seasonBadge">
+    <span class="s-dot"></span><span id="seasonName">春</span>
+  </div>
+  <div class="clock">
+    <div class="day">第 <b id="dayNum">1</b> 天</div>
+    <div class="phase"><i id="phaseFill"></i></div>
+  </div>
+  <div class="speed">
+    <button data-speed="0" title="暂停">‖</button>
+    <button data-speed="1" class="on">1×</button>
+    <button data-speed="4">4×</button>
+    <button data-speed="16">16×</button>
+  </div>
+</div>
+
+<!-- 右上资源 -->
+<div id="resbar" class="panel">
+  <div class="res"><span class="ico coin">◎</span><b id="resMoney">0</b><span class="lbl">金币</span></div>
+  <div class="res"><span class="ico">🌾</span><b id="resRice">0</b><span class="lbl">稻谷</span></div>
+  <div class="res"><span class="ico">🎋</span><b id="resStraw">0</b><span class="lbl">稻草</span></div>
+  <div class="res"><span class="ico">🌱</span><b id="resSeed">0</b><span class="lbl">种子</span></div>
+</div>
+
+<!-- 选中面板 -->
+<div id="inspect" class="panel hidden">
+  <div class="ins-head">
+    <span id="insTitle">—</span>
+    <button id="insClose" class="x" title="关闭">×</button>
+  </div>
+  <div id="insBody" class="ins-body"></div>
+</div>
+
+<!-- 底部日志 -->
+<div id="log" class="panel"></div>
+
+<!-- 帮助 -->
+<div id="help" class="panel">
+  <div class="h-title">牧场物语 · 四季</div>
+  <div class="h-row"><kbd>拖拽</kbd> 旋转 · <kbd>滚轮</kbd> 缩放 · <kbd>右键拖拽</kbd> 平移</div>
+  <div class="h-row"><kbd>点击地块</kbd> 播种 / 浇水 / 收割</div>
+  <div class="h-row"><kbd>点击动物</kbd> 查看状态 / 喂食 / 收产</div>
+  <div class="h-row"><kbd>空格</kbd> 暂停 · <kbd>1/2/3</kbd> 速度 · <kbd>H</kbd> 隐藏</div>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "./lib/three/three.module.js",
+    "three/addons/": "./lib/three/addons/"
+  }
+}
+</script>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
